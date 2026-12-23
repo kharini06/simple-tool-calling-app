@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tool Calling Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Main container of the application -->
+    <div class="container">
+
+        <!-- Application heading -->
+        <h1>Tool Calling Assistant</h1>
+        <p>Enter your request and let the application choose a tool.</p>
+
+        <!-- Input section where users enter their requests -->
+        <div class="input-section">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Example: Calculate 25 + 30"
+            >
+
+            <!-- Button to process the user request -->
+            <button id="submitBtn">Submit</button>
+
+        </div>
+
+        <!-- Section to display which tool was called -->
+        <div id="toolInfo"></div>
+
+        <!-- Section to display the tool execution result -->
+        <div id="result"></div>
+
+    </div>
+
+    <!-- Connect the external JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
